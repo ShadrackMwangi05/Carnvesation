@@ -1,0 +1,10 @@
+{
+  "description": "Shop quality automotive spare parts by vehicle, compare products, and manage orders with a streamlined marketplace for drivers and auto businesses.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
